@@ -109,9 +109,6 @@ EasyOCR_Project/
 MBA (Business Analytics), University of Hyderabad  
 *B.Pharm — Combining healthcare domain knowledge with applied analytics & AI*
 
-**Vishal Katiyar**  
-MBA (Business Analytics), University of Hyderabad  
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishalkatiyar500)
  
 *Developed for educational and portfolio purposes.*
