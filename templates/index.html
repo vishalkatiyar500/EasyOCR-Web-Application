@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyOCR Application</title>
+    <link rel="icon" href="{{ url_for('static', filename='logo.svg') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="app-header">
+    <img class="logo" src="{{ url_for('static', filename='logo.svg') }}" alt="">
+    <h1>EasyOCR Application</h1>
+    <p>Extract text from images and export it as TXT or Excel</p>
+</header>
+
+<main class="container">
+    <div class="toolbar">
+        <input type="file" id="fileInput" accept=".jpg,.jpeg,.png,.pdf">
+        <label for="language"><b>Language:</b></label>
+        <select id="language">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="ja">Japanese</option>
+            <option value="ko">Korean</option>
+            <option value="ch_sim">Chinese (Simplified)</option>
+        </select>
+        <button onclick="uploadFile()">Extract Text</button>
+        <button onclick="copyText()">Copy Text</button>
+        <button onclick="downloadText()">Download TXT</button>
+        <button onclick="downloadExcel()">Download Excel</button>
+    </div>
+
+    <div class="content">
+        <section class="left-panel">
+            <h2>Preview</h2>
+            <img id="preview" alt="Preview of the uploaded file">
+            <p class="placeholder">Choose a file to see it here.</p>
+        </section>
+
+        <section class="right-panel">
+            <h2>Results</h2>
+            <div id="summary" class="summary-box"></div>
+            <div id="output"></div>
+        </section>
+    </div>
+</main>
+
+<div id="loading" class="loading" role="status" hidden>
+    <div class="spinner"></div>
+    <p>Extracting text, please wait…</p>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+<script src="{{ url_for('static', filename='loader.js') }}"></script>
+</body>
+</html>

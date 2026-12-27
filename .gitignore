@@ -1,0 +1,29 @@
+# Virtual environments
+venv/
+gpu_env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded documents
+uploads/*
+!uploads/.gitkeep
+
+# Environment variables
+.env
+
+# Generated OCR images
+static/boxed_image.jpg
+
+# Model weights
+*.pth
+*.pt
+
+# IDE settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
